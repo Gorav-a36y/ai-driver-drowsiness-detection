@@ -10,6 +10,10 @@ A real-time driver eye monitoring system that detects drowsiness and fires an **
 > Keep eyes closed → alarm gets faster and louder
 > Open eyes → alarm stops instantly
 
+https://github.com/Gorav-a36y/ai-driver-drowsiness-detection/blob/main/demo.mp4
+or
+https://youtube.com/shorts/7wjkE9DE5iE
+
 ---
 
 ## 🚨 How The Alarm Works
